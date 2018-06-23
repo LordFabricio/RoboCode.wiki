@@ -8,10 +8,7 @@ Os testes tem objetivo de medir o desempenho da equipe em relação aos outros r
 
 
 ## Teste 01
-**Adversário:** 
-sample.Walls
-sample.Tracker
-sample.SpinBot
+**Adversários:** sample.Walls | sample.Tracker | sample.SpinBot
 
 **Modo:** 1 X 1
 
@@ -28,10 +25,7 @@ sample.SpinBot
 **Analise:**
 
 ## Teste 02
-**Adversário:** 
-sample.Walls
-sample.Tracker
-sample.SpinBot
+**Adversários:** sample.Walls | sample.Tracker | sample.SpinBot
 
 **Modo:** 1 X 1
 
