@@ -24,7 +24,7 @@ Os testes tem objetivo de medir o desempenho do robô em relação aos outros ro
 
 **Estatísticas:**
 
-![](https://raw.githubusercontent.com/LordFabricio/RoboCode/master/Imagens/2%20VS%20WALL.png)
+![](https://raw.githubusercontent.com/LordFabricio/RoboCode/master/Imagens/2%20VS%20TRACKER.png)
 
 ## Teste 03
 **Adversário:** sample.SpinBot | **Modo:** 1 X 1 | **Rounds:** 10 | **Arena:** 1000 X 1000 | **BorderGuard:** Sim
