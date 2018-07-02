@@ -20,23 +20,8 @@ Os testes tem objetivo de medir o desempenho da equipe em relação aos outros r
 
 **Resultado:**
 
-[ -- ANEXAR IMAGEM -- ]
+![](https://raw.githubusercontent.com/LordFabricio/RoboCode/master/Imagens/EQUIPE%20VS%20BOTS%20RESULTADO.png)
 
-**Analise:**
+**Estatísticas:**
 
-## Teste 02
-**Adversários:** sample.Walls | sample.Tracker | sample.SpinBot
-
-**Modo:** 3 X 3
-
-**Rounds:** 10
-
-**Arena:** 1000 X 1000
-
-**BorderGuard:** Sim
-
-**Resultado:**
-
-[ -- ANEXAR IMAGEM -- ]
-
-**Analise:**
+![](https://raw.githubusercontent.com/LordFabricio/RoboCode/master/Imagens/EQUIPE%20SEM%20BORDER.png)
