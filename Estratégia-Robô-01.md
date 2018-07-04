@@ -2,54 +2,20 @@
 
 ### Ações
 
-* Detectar um inimigo
+- Não entrar na distância do BorderGuard.
 
-* Apontar o canhão para a direção deste inimigo
+- Não atirar no BorderGuard.
 
-* Dar um tiro fraco
+- Não atirar em robôs aliados.
 
-* Verificar se o tiro errou ou acertou
+- Assim que começar, girar o rada e encontrar um robô inimigo.
 
-* Se acertou
+- Atirar no primeiro robô inimigo encontrado no radar.
 
-  * Atirar tiro mais forte
+- Não ficar parado por muito tempo.
 
-  * Verificar se o tiro erro ou acertou 
+- Se errar muitos tiros (2 ou 3), localizar o robô inimigo novamente e mover-se.
 
-  * Se acertou
+- Se acertar mais de um tiro (2 ou 3) no inimigo localizado, atirar um tiro mais forte.
 
-    * Continue atirando o mesmo tiro
-
-  * Se errou
-
-    * Se mover para direita
-
-    * Detectar o inimigo novamente
-
-    * Apontar o canhão para a direção deste inimigo
-
-    * Dar tiro mais fraco
-
-    * Verificar se o tiro errou ou acertou
-
-* Se errou
-
-  * Se mover para esquerda
-
-  * Detectar um inimigo novamente
-
-  * Apontar o canhão para a direção deste inimigo
-
-  * Dar um tiro mais fraco
-
-  * Verificar se o tiro errou ou acertou
-
-* Se receber dano (de tiro ou bater na parede)
-
-  * Mover para trás e para o lado
-
-  * Detectar o inimigo
-
-  * Dar tiro mais fraco
-
-  * Verificar se o tiro errou ou acertou
+- Se levar muitos tiros (2 ou 3), mover-se para outra localização.
